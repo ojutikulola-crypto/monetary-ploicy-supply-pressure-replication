@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these replication materials, please cite this repository and the associated manuscript."
+title: "Replication Materials for Should Monetary Policy Accommodate Cost-Push Inflation? Evidence from U.S. Supply Pressures and Monetary Tightening"
+type: software
+authors:
+  - family-names: "Ojutiku"
+    given-names: "Adelola"
+version: 1.0.0
+date-released: 2026-08-10
+license: MIT
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: "Ojutiku"
+      given-names: "Adelola"
+  title: "Should Monetary Policy Accommodate Cost-Push Inflation? Evidence from U.S. Supply Pressures and Monetary Tightening"
+  year: 2026
