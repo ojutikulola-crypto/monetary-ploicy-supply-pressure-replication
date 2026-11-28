@@ -73,7 +73,7 @@ The analysis is written in R. The main script uses the following packages:
 - `knitr`
 - `kableExtra`
 
-The script checks for missing packages and installs them from CRAN if necessary. For a fully archival replication package, users may additionally create an `renv.lock` file after a successful run.
+
 
 ## Data sources
 
@@ -141,14 +141,6 @@ Because FRED series can be revised over time, a future run that downloads curren
 
 The source datasets remain subject to their original providers' terms. Raw external data are intentionally not bundled in this public-ready package. See [`DATA_LICENSE.md`](DATA_LICENSE.md).
 
-## Citation
 
-A machine-readable [`CITATION.cff`](CITATION.cff) is included. After the repository is published on GitHub, the repository landing page should expose GitHub's **Cite this repository** interface.
 
-## License
 
-The replication code and original repository documentation are released under the MIT License. This license does **not** apply to external datasets or third-party materials.
-
-## Contact
-
-For questions about the replication package, add a public contact email here before publication, or omit this section if you prefer not to publish an email address.
